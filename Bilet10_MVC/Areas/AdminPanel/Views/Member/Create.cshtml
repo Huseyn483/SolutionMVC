@@ -1,0 +1,33 @@
+﻿@using Bilet10_MVC.Areas.ViewModels
+@model CreateVM
+
+<div class="row">
+    <div class="col-md-6 grid-margin stretch-card">
+        <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">Create form</h4>
+     
+                <form class="forms-sample" method="post">
+                    <div class="form-group">
+                        <label asp-for="PhotoUrl">Photo</label>
+                        <input asp-for="PhotoUrl" class="form-control" placeholder="Photo">
+                        <span asp-validation-for="PhotoUrl"></span>
+                    </div>
+                    <div class="form-group">
+                            <label asp-for="Title">Title</label>
+                            <input asp-for="Title" class="form-control" placeholder="Title">
+                                <span asp-validation-for="Title"></span>
+                    </div>
+                    <div class="form-group">
+                                <label asp-for="Description">Description</label>
+                                <input asp-for="Description" class="form-control" placeholder="Description">
+                                    <span asp-validation-for="Description"></span>
+                    </div>
+                
+                    <button type="submit" class="btn btn-primary me-2">Create</button>
+                    <a class="btn btn-light" asp-action="Index">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+    </div>
